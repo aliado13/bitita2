@@ -1,0 +1,12 @@
+SISTEMA ESCOLAR - LICENÇA DE USO
+================================
+
+Este software foi desenvolvido para uso interno escolar.
+
+Versão: 3.0
+Uso permitido para toda a equipe da escola.
+
+Proibida a redistribuição comercial sem autorização.
+
+Os dados dos alunos são armazenados localmente no arquivo
+"estudantes.db" e são de responsabilidade da instituição.
